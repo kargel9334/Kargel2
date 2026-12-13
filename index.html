@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Barakendua Smart Village</title>
+<meta name="description" content="Barakendua Smart Village: Digital Village, Developed Village.">
+<meta name="theme-color" content="#166534">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home" data-root="">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="site-header"><noscript><p style="padding:1rem">JavaScript is needed for the menu.</p></noscript></div>
+<main id="main">
+<section class="hero">
+  <img src="assets/images/hero-landscape.svg" alt="Illustration of paddy fields, hills and a village house at Barakendua">
+  <div class="container"><div class="hero-copy">
+    <h1>Barakendua</h1>
+    <p class="tagline" data-i18n="hero.tagline"></p>
+    <p class="intro" data-i18n="hero.intro"></p>
+    <div class="hero-actions">
+      <a class="btn btn-light" href="#overview" data-i18n="hero.explore"></a>
+      <a class="btn btn-ghost" href="pages/dashboard.html" data-i18n="hero.dashboard"></a>
+    </div>
+  </div></div>
+</section>
+
+<section class="section" id="overview" aria-labelledby="overview-h">
+  <div class="container">
+    <div class="section-head"><h2 id="overview-h" data-i18n="stats.title"></h2><span class="demo-note" data-i18n="stats.note"></span></div>
+    <div class="stats-grid" id="stats-grid"></div>
+  </div>
+</section>
+
+<section class="section alt" id="info" aria-labelledby="info-h">
+  <div class="container">
+    <div class="section-head"><h2 id="info-h" data-i18n="info.title"></h2><p data-i18n="info.sub"></p></div>
+    <div class="info-grid" id="info-grid"></div>
+  </div>
+</section>
+
+<section class="section" id="development" aria-labelledby="dev-h">
+  <div class="container">
+    <div class="section-head"><h2 id="dev-h" data-i18n="dev.title"></h2><p data-i18n="dev.sub"></p></div>
+    <div class="info-grid" id="dev-grid"></div>
+  </div>
+</section>
+
+<section class="section soft" id="culture" aria-labelledby="culture-h">
+  <div class="container culture-layout">
+    <div>
+      <h2 id="culture-h" data-i18n="culture.title"></h2>
+      <p data-i18n="culture.intro"></p>
+      <p class="note" data-i18n="culture.note"></p>
+      <a class="btn btn-primary" href="pages/culture.html" data-i18n="culture.cta"></a>
+    </div>
+    <div class="culture-grid" id="culture-grid"></div>
+  </div>
+</section>
+
+<section class="section alt" id="news" aria-labelledby="news-h">
+  <div class="container">
+    <div class="section-head"><h2 id="news-h" data-i18n="news.title"></h2><p data-i18n="news.sub"></p></div>
+    <div class="info-grid" id="news-grid"></div>
+    <p style="margin-top:1.5rem"><a class="btn btn-outline" href="pages/news.html" data-i18n="news.more"></a></p>
+  </div>
+</section>
+
+<section class="section" id="gallery" aria-labelledby="gal-h">
+  <div class="container">
+    <div class="section-head"><h2 id="gal-h" data-i18n="gal.title"></h2><p data-i18n="gal.sub"></p></div>
+    <div class="info-grid" id="gallery-grid"></div>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="js/utils.js"></script>
+<script src="js/demo-data.js"></script>
+<script src="js/config.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="components/header.js"></script>
+<script src="components/footer.js"></script>
+<script src="components/cards.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
